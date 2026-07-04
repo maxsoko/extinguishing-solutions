@@ -1,0 +1,1021 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Extinguishing Solutions | Fire Protection Services NYC</title>
+  <meta name="description" content="Extinguishing Solutions provides commercial kitchen fire suppression, sprinkler systems, fire alarms, and emergency FDNY violation correction across NYC, Long Island, and Westchester. Call (929) 899-8965.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Archivo', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <script src="https://code.iconify.design/iconify-icon/2.1.0/iconify-icon.min.js"></script>
+  <!-- Google Analytics placeholder: add tracking ID here if needed -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Extinguishing Solutions",
+    "description": "Full-service fire protection company serving New York City, Long Island, and Westchester County.",
+    "telephone": "+19298998965",
+    "email": "info@extinguishingsolutions.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "New York",
+      "addressRegion": "NY",
+      "addressCountry": "US"
+    },
+    "areaServed": ["New York City", "Long Island", "Westchester County"],
+    "url": "https://extinguishingsolutions.com",
+    "priceRange": "$$",
+    "openingHours": "Mo-Su 00:00-23:59"
+  }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    @keyframes gridMove { 0% { transform: translate(0,0); } 100% { transform: translate(50px,50px); } }
+    @keyframes orbFloat1 { 0%,100% { transform: translate(0,0) scale(1); } 50% { transform: translate(30px,-40px) scale(1.1); } }
+    @keyframes orbFloat2 { 0%,100% { transform: translate(0,0) scale(1); } 50% { transform: translate(-40px,30px) scale(0.9); } }
+    @keyframes orbFloat3 { 0%,100% { transform: translate(0,0); } 33% { transform: translate(20px,20px); } 66% { transform: translate(-20px,10px); } }
+    @keyframes scanline { 0% { transform: translateY(-100%); } 100% { transform: translateY(100vh); } }
+    @keyframes shimmer { 0% { background-position: -200% center; } 100% { background-position: 200% center; } }
+    @keyframes floatY { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-12px); } }
+    @keyframes floatY2 { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+    @keyframes spinSlow { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes spinSlowRev { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+    @keyframes dashMove { to { stroke-dashoffset: 0; } }
+    @keyframes pulseRing { 0% { transform: scale(0.8); opacity: 1; } 100% { transform: scale(2); opacity: 0; } }
+    @keyframes marquee { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+    @keyframes blink { 0%,100% { opacity: 1; } 50% { opacity: 0.3; } }
+    .animate-gridMove { animation: gridMove 20s linear infinite; }
+    .animate-orbFloat1 { animation: orbFloat1 8s ease-in-out infinite; }
+    .animate-orbFloat2 { animation: orbFloat2 10s ease-in-out infinite; }
+    .animate-orbFloat3 { animation: orbFloat3 12s ease-in-out infinite; }
+    .animate-scanline { animation: scanline 8s linear infinite; }
+    .animate-shimmer { background-size: 200% auto; animation: shimmer 3s linear infinite; }
+    .animate-floatY { animation: floatY 4s ease-in-out infinite; }
+    .animate-floatY2 { animation: floatY2 5s ease-in-out infinite; }
+    .animate-spinSlow { animation: spinSlow 20s linear infinite; }
+    .animate-spinSlowRev { animation: spinSlowRev 25s linear infinite; }
+    .animate-marquee { animation: marquee 30s linear infinite; }
+    .animate-blink { animation: blink 2s ease-in-out infinite; }
+    .reveal { opacity: 0; transform: translateY(30px); transition: opacity 0.7s ease, transform 0.7s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    .reveal-left { opacity: 0; transform: translateX(-30px); transition: opacity 0.7s ease, transform 0.7s ease; }
+    .reveal-left.visible { opacity: 1; transform: translateX(0); }
+    .reveal-right { opacity: 0; transform: translateX(30px); transition: opacity 0.7s ease, transform 0.7s ease; }
+    .reveal-right.visible { opacity: 1; transform: translateX(0); }
+    .magnetic-btn { transition: transform 0.2s ease; }
+    #scroll-progress { transform-origin: left; transform: scaleX(0); }
+    .faq-answer { max-height: 0; overflow: hidden; transition: max-height 0.4s ease, padding 0.4s ease; }
+    .faq-item.open .faq-answer { max-height: 300px; }
+    .faq-item.open .faq-icon { transform: rotate(45deg); }
+    .gallery-item { transition: opacity 0.4s ease, transform 0.4s ease; }
+    .gallery-item.hidden-filter { display: none; }
+    #mobile-menu { max-height: 0; overflow: hidden; transition: max-height 0.4s ease; }
+    #mobile-menu.open { max-height: 500px; }
+    .hero-parallax { will-change: transform; }
+    #particle-canvas { position: fixed; inset: 0; z-index: 0; pointer-events: none; }
+    .gradient-text { background: linear-gradient(135deg, #f59e0b, #fbbf24, #f59e0b); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+    .card-glow:hover { box-shadow: 0 0 30px rgba(245,158,11,0.15); }
+    .stat-counter { font-variant-numeric: tabular-nums; }
+  </style>
+</head>
+<body class="bg-zinc-950 text-zinc-300 antialiased overflow-x-hidden" style="font-family:'Inter',sans-serif;">
+
+  <!-- Scroll Progress -->
+  <div id="scroll-progress" class="fixed top-0 left-0 h-0.5 w-full bg-amber-500 z-[100]" aria-hidden="true"></div>
+
+  <!-- Particle Canvas -->
+  <canvas id="particle-canvas" aria-hidden="true"></canvas>
+
+  <!-- Animated Background -->
+  <div class="fixed inset-0 z-0 pointer-events-none overflow-hidden" aria-hidden="true">
+    <div class="absolute inset-0 opacity-[0.03]" style="background-image: linear-gradient(rgba(245,158,11,0.5) 1px, transparent 1px), linear-gradient(90deg, rgba(245,158,11,0.5) 1px, transparent 1px); background-size: 60px 60px; animation: gridMove 20s linear infinite;"></div>
+    <div class="absolute top-1/4 -left-32 w-96 h-96 bg-amber-500/10 rounded-full blur-3xl animate-orbFloat1"></div>
+    <div class="absolute bottom-1/4 -right-32 w-80 h-80 bg-amber-600/8 rounded-full blur-3xl animate-orbFloat2"></div>
+    <div class="absolute top-1/2 left-1/2 w-64 h-64 bg-amber-400/5 rounded-full blur-3xl animate-orbFloat3"></div>
+    <div class="absolute inset-0 opacity-[0.02]">
+      <div class="w-full h-px bg-gradient-to-r from-transparent via-amber-500 to-transparent animate-scanline"></div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header id="site-header" class="fixed top-0.5 left-0 right-0 z-50 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 lg:h-20">
+        <a href="#start" class="flex items-center gap-3 group" aria-label="Extinguishing Solutions home">
+          <div class="w-10 h-10 lg:w-12 lg:h-12 rounded-lg bg-amber-500 flex items-center justify-center font-display font-bold text-zinc-950 text-lg lg:text-xl group-hover:scale-105 transition-transform">ES</div>
+          <div class="hidden sm:block">
+            <span class="font-display font-bold text-white text-lg leading-tight block">Extinguishing Solutions</span>
+            <span class="text-xs text-zinc-500 tracking-wider uppercase">Fire Protection NYC</span>
+          </div>
+        </a>
+        <nav class="hidden lg:flex items-center gap-8" aria-label="Main navigation">
+          <a href="#services" class="text-sm text-zinc-400 hover:text-amber-500 transition-colors">Services</a>
+          <a href="#why" class="text-sm text-zinc-400 hover:text-amber-500 transition-colors">Why Us</a>
+          <a href="#process" class="text-sm text-zinc-400 hover:text-amber-500 transition-colors">Process</a>
+          <a href="#projects" class="text-sm text-zinc-400 hover:text-amber-500 transition-colors">Projects</a>
+          <a href="#faq" class="text-sm text-zinc-400 hover:text-amber-500 transition-colors">FAQ</a>
+          <a href="#contact" class="text-sm text-zinc-400 hover:text-amber-500 transition-colors">Contact</a>
+        </nav>
+        <div class="hidden lg:flex items-center gap-4">
+          <a href="tel:+19298998965" class="text-sm text-zinc-400 hover:text-amber-500 transition-colors flex items-center gap-2">
+            <iconify-icon icon="mdi:phone" width="16"></iconify-icon>
+            (929) 899-8965
+          </a>
+          <a href="#contact" class="magnetic-btn inline-flex items-center gap-2 px-5 py-2.5 bg-amber-500 hover:bg-amber-400 text-zinc-950 font-semibold text-sm rounded-lg transition-colors">
+            Get a Quote
+            <iconify-icon icon="mdi:arrow-right" width="16"></iconify-icon>
+          </a>
+        </div>
+        <button id="mobile-menu-btn" class="lg:hidden p-2 text-zinc-400 hover:text-white" aria-label="Toggle mobile menu" aria-expanded="false">
+          <iconify-icon icon="mdi:menu" width="28" id="menu-icon-open"></iconify-icon>
+          <iconify-icon icon="mdi:close" width="28" id="menu-icon-close" class="hidden"></iconify-icon>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-menu" class="lg:hidden bg-zinc-950/95 backdrop-blur-xl border-b border-zinc-800/50">
+      <nav class="max-w-7xl mx-auto px-4 py-4 flex flex-col gap-3" aria-label="Mobile navigation">
+        <a href="#services" class="mobile-nav-link py-2 text-zinc-300 hover:text-amber-500">Services</a>
+        <a href="#why" class="mobile-nav-link py-2 text-zinc-300 hover:text-amber-500">Why Us</a>
+        <a href="#process" class="mobile-nav-link py-2 text-zinc-300 hover:text-amber-500">Process</a>
+        <a href="#projects" class="mobile-nav-link py-2 text-zinc-300 hover:text-amber-500">Projects</a>
+        <a href="#faq" class="mobile-nav-link py-2 text-zinc-300 hover:text-amber-500">FAQ</a>
+        <a href="#contact" class="mobile-nav-link py-2 text-zinc-300 hover:text-amber-500">Contact</a>
+        <a href="tel:+19298998965" class="py-2 text-amber-500 font-semibold">(929) 899-8965</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="relative z-10">
+
+    <!-- Hero -->
+    <section id="start" class="relative min-h-screen flex items-center justify-start pt-20 pb-28 sm:pb-0 overflow-hidden">
+      <div class="absolute inset-0 z-0">
+        <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=1920&q=80" alt="Commercial fire sprinkler system installation" class="hero-parallax w-full h-full object-cover opacity-30" id="hero-bg">
+        <div class="absolute inset-0 bg-gradient-to-r from-zinc-950 via-zinc-950/85 to-zinc-950/25"></div>
+        <div class="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-zinc-950 to-transparent"></div>
+      </div>
+      <div class="relative z-10 w-full max-w-7xl mx-auto px-5 sm:px-8 lg:pl-12 xl:pl-16 py-20 lg:py-32">
+        <div class="max-w-2xl lg:max-w-3xl text-left">
+          <div class="reveal inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-amber-500/30 bg-amber-500/10 text-amber-500 text-sm font-medium mb-6">
+            <span class="w-2 h-2 rounded-full bg-amber-500 animate-blink"></span>
+            24/7 Emergency Fire Protection — NYC &amp; Tri-State
+          </div>
+          <h1 class="reveal font-display text-4xl sm:text-5xl lg:text-7xl font-bold text-white leading-[1.1] mb-6" style="transition-delay:0.1s">
+            Protecting New York<br><span class="gradient-text">Buildings &amp; Businesses</span>
+          </h1>
+          <p class="reveal text-lg sm:text-xl text-zinc-400 leading-relaxed mb-8 max-w-2xl" style="transition-delay:0.2s">
+            Full-service fire protection — kitchen suppression, sprinklers, alarms, standpipes, and FDNY violation correction. Licensed professionals serving all five boroughs, Long Island, and Westchester.
+          </p>
+          <div class="reveal flex flex-col sm:flex-row gap-4 mb-12" style="transition-delay:0.3s">
+            <a href="#contact" class="magnetic-btn inline-flex items-center justify-center gap-2 px-8 py-4 bg-amber-500 hover:bg-amber-400 text-zinc-950 font-semibold rounded-lg transition-colors text-lg">
+              Request a Free Quote
+              <iconify-icon icon="mdi:arrow-right" width="20"></iconify-icon>
+            </a>
+            <a href="tel:+19298998965" class="inline-flex items-center justify-center gap-2 px-8 py-4 border border-zinc-700 hover:border-amber-500/50 text-white font-semibold rounded-lg transition-colors text-lg">
+              <iconify-icon icon="mdi:phone" width="20"></iconify-icon>
+              (929) 899-8965
+            </a>
+          </div>
+          <div class="reveal flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:gap-6 text-sm text-zinc-500" style="transition-delay:0.4s">
+            <span class="flex items-center gap-2"><iconify-icon icon="mdi:shield-check" class="text-amber-500 shrink-0" width="18"></iconify-icon> Licensed &amp; Insured</span>
+            <span class="flex items-center gap-2"><iconify-icon icon="mdi:clock-fast" class="text-amber-500 shrink-0" width="18"></iconify-icon> Same-Day Emergency</span>
+            <span class="flex items-center gap-2"><iconify-icon icon="mdi:certificate" class="text-amber-500 shrink-0" width="18"></iconify-icon> FDNY Compliant</span>
+          </div>
+        </div>
+      </div>
+      <div class="absolute bottom-6 left-1/2 -translate-x-1/2 sm:bottom-8 sm:left-8 sm:translate-x-0 lg:left-12 xl:left-16 animate-floatY2">
+        <a href="#services" class="flex flex-col items-center sm:items-start gap-2 text-zinc-500 hover:text-amber-500 transition-colors" aria-label="Scroll to services">
+          <span class="text-xs uppercase tracking-widest">Scroll</span>
+          <iconify-icon icon="mdi:chevron-down" width="24"></iconify-icon>
+        </a>
+      </div>
+    </section>
+
+    <!-- Marquee -->
+    <div class="relative border-y border-zinc-800/50 bg-zinc-900/50 overflow-hidden py-4" aria-hidden="true">
+      <div class="flex animate-marquee whitespace-nowrap">
+        <div class="flex items-center gap-8 px-4">
+          <span class="text-zinc-500 text-sm uppercase tracking-widest flex items-center gap-2"><iconify-icon icon="mdi:fire" class="text-amber-500"></iconify-icon> Kitchen Fire Suppression</span>
+          <span class="text-zinc-500 text-sm uppercase tracking-widest flex items-center gap-2"><iconify-icon icon="mdi:water" class="text-amber-500"></iconify-icon> Sprinkler Systems</span>
+          <span class="text-zinc-500 text-sm uppercase tracking-widest flex items-center gap-2"><iconify-icon icon="mdi:bell-alert" class="text-amber-500"></iconify-icon> Fire Alarms</span>
+          <span class="text-zinc-500 text-sm uppercase tracking-widest flex items-center gap-2"><iconify-icon icon="mdi:pipe" class="text-amber-500"></iconify-icon> Standpipe &amp; Hose</span>
+          <span class="text-zinc-500 text-sm uppercase tracking-widest flex items-center gap-2"><iconify-icon icon="mdi:fire-extinguisher" class="text-amber-500"></iconify-icon> Extinguishers</span>
+          <span class="text-zinc-500 text-sm uppercase tracking-widest flex items-center gap-2"><iconify-icon icon="mdi:fan" class="text-amber-500"></iconify-icon> Hood &amp; Duct Cleaning</span>
+          <span class="text-zinc-500 text-sm uppercase tracking-widest flex items-center gap-2"><iconify-icon icon="mdi:alert-circle" class="text-amber-500"></iconify-icon> FDNY Violation Correction</span>
+          <span class="text-zinc-500 text-sm uppercase tracking-widest flex items-center gap-2"><iconify-icon icon="mdi:map-marker" class="text-amber-500"></iconify-icon> NYC • Long Island • Westchester</span>
+        </div>
+        <div class="flex items-center gap-8 px-4">
+          <span class="text-zinc-500 text-sm uppercase tracking-widest flex items-center gap-2"><iconify-icon icon="mdi:fire" class="text-amber-500"></iconify-icon> Kitchen Fire Suppression</span>
+          <span class="text-zinc-500 text-sm uppercase tracking-widest flex items-center gap-2"><iconify-icon icon="mdi:water" class="text-amber-500"></iconify-icon> Sprinkler Systems</span>
+          <span class="text-zinc-500 text-sm uppercase tracking-widest flex items-center gap-2"><iconify-icon icon="mdi:bell-alert" class="text-amber-500"></iconify-icon> Fire Alarms</span>
+          <span class="text-zinc-500 text-sm uppercase tracking-widest flex items-center gap-2"><iconify-icon icon="mdi:pipe" class="text-amber-500"></iconify-icon> Standpipe &amp; Hose</span>
+          <span class="text-zinc-500 text-sm uppercase tracking-widest flex items-center gap-2"><iconify-icon icon="mdi:fire-extinguisher" class="text-amber-500"></iconify-icon> Extinguishers</span>
+          <span class="text-zinc-500 text-sm uppercase tracking-widest flex items-center gap-2"><iconify-icon icon="mdi:fan" class="text-amber-500"></iconify-icon> Hood &amp; Duct Cleaning</span>
+          <span class="text-zinc-500 text-sm uppercase tracking-widest flex items-center gap-2"><iconify-icon icon="mdi:alert-circle" class="text-amber-500"></iconify-icon> FDNY Violation Correction</span>
+          <span class="text-zinc-500 text-sm uppercase tracking-widest flex items-center gap-2"><iconify-icon icon="mdi:map-marker" class="text-amber-500"></iconify-icon> NYC • Long Island • Westchester</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Stats -->
+    <section class="py-16 lg:py-20 border-b border-zinc-800/50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-12">
+          <div class="reveal text-center">
+            <div class="stat-counter font-display text-4xl lg:text-5xl font-bold text-amber-500 mb-2" data-target="10" data-suffix="+">0</div>
+            <div class="text-sm text-zinc-500 uppercase tracking-wider">Years Experience</div>
+          </div>
+          <div class="reveal text-center" style="transition-delay:0.1s">
+            <div class="stat-counter font-display text-4xl lg:text-5xl font-bold text-amber-500 mb-2" data-target="500" data-suffix="+">0</div>
+            <div class="text-sm text-zinc-500 uppercase tracking-wider">Buildings Protected</div>
+          </div>
+          <div class="reveal text-center" style="transition-delay:0.2s">
+            <div class="stat-counter font-display text-4xl lg:text-5xl font-bold text-amber-500 mb-2" data-target="5" data-suffix="">0</div>
+            <div class="text-sm text-zinc-500 uppercase tracking-wider">NYC Boroughs Served</div>
+          </div>
+          <div class="reveal text-center" style="transition-delay:0.3s">
+            <div class="stat-counter font-display text-4xl lg:text-5xl font-bold text-amber-500 mb-2" data-target="24" data-suffix="/7">0</div>
+            <div class="text-sm text-zinc-500 uppercase tracking-wider">Emergency Response</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="py-20 lg:py-28">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+          <span class="reveal inline-block text-amber-500 text-sm font-semibold uppercase tracking-widest mb-4">Our Services</span>
+          <h2 class="reveal font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-4" style="transition-delay:0.1s">Complete Fire Protection Solutions</h2>
+          <p class="reveal text-zinc-400 max-w-2xl mx-auto text-lg" style="transition-delay:0.2s">From design and installation to inspection, testing, and maintenance — we keep your property compliant and protected.</p>
+        </div>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="reveal card-glow group p-6 lg:p-8 rounded-2xl border border-zinc-800/80 bg-zinc-900/50 hover:border-amber-500/30 transition-all duration-300">
+            <div class="w-14 h-14 rounded-xl bg-amber-500/10 flex items-center justify-center mb-5 group-hover:bg-amber-500/20 transition-colors">
+              <iconify-icon icon="mdi:fire" class="text-amber-500" width="28"></iconify-icon>
+            </div>
+            <h3 class="font-display text-xl font-bold text-white mb-3">Commercial Kitchen Fire Suppression</h3>
+            <p class="text-zinc-400 text-sm leading-relaxed mb-4">Ansul and commercial hood suppression systems for restaurants, hotels, and food service kitchens. Design, install, recharge, and annual inspections.</p>
+            <a href="#contact" class="text-amber-500 text-sm font-semibold flex items-center gap-1 hover:gap-2 transition-all">Learn More <iconify-icon icon="mdi:arrow-right" width="16"></iconify-icon></a>
+          </div>
+          <div class="reveal card-glow group p-6 lg:p-8 rounded-2xl border border-zinc-800/80 bg-zinc-900/50 hover:border-amber-500/30 transition-all duration-300" style="transition-delay:0.05s">
+            <div class="w-14 h-14 rounded-xl bg-amber-500/10 flex items-center justify-center mb-5 group-hover:bg-amber-500/20 transition-colors">
+              <iconify-icon icon="mdi:water" class="text-amber-500" width="28"></iconify-icon>
+            </div>
+            <h3 class="font-display text-xl font-bold text-white mb-3">Fire Sprinkler Systems</h3>
+            <p class="text-zinc-400 text-sm leading-relaxed mb-4">Wet, dry, and pre-action sprinkler systems for commercial and residential buildings. Installation, hydrostatic testing, and 5-year inspections.</p>
+            <a href="#contact" class="text-amber-500 text-sm font-semibold flex items-center gap-1 hover:gap-2 transition-all">Learn More <iconify-icon icon="mdi:arrow-right" width="16"></iconify-icon></a>
+          </div>
+          <div class="reveal card-glow group p-6 lg:p-8 rounded-2xl border border-zinc-800/80 bg-zinc-900/50 hover:border-amber-500/30 transition-all duration-300" style="transition-delay:0.1s">
+            <div class="w-14 h-14 rounded-xl bg-amber-500/10 flex items-center justify-center mb-5 group-hover:bg-amber-500/20 transition-colors">
+              <iconify-icon icon="mdi:pipe" class="text-amber-500" width="28"></iconify-icon>
+            </div>
+            <h3 class="font-display text-xl font-bold text-white mb-3">Standpipe &amp; Hose Systems</h3>
+            <p class="text-zinc-400 text-sm leading-relaxed mb-4">Class I, II, and III standpipe systems with hose cabinets. Pressure testing, valve maintenance, and FDNY-required certifications.</p>
+            <a href="#contact" class="text-amber-500 text-sm font-semibold flex items-center gap-1 hover:gap-2 transition-all">Learn More <iconify-icon icon="mdi:arrow-right" width="16"></iconify-icon></a>
+          </div>
+          <div class="reveal card-glow group p-6 lg:p-8 rounded-2xl border border-zinc-800/80 bg-zinc-900/50 hover:border-amber-500/30 transition-all duration-300" style="transition-delay:0.15s">
+            <div class="w-14 h-14 rounded-xl bg-amber-500/10 flex items-center justify-center mb-5 group-hover:bg-amber-500/20 transition-colors">
+              <iconify-icon icon="mdi:bell-alert" class="text-amber-500" width="28"></iconify-icon>
+            </div>
+            <h3 class="font-display text-xl font-bold text-white mb-3">Fire Alarm &amp; Detection</h3>
+            <p class="text-zinc-400 text-sm leading-relaxed mb-4">Addressable fire alarm panels, smoke detectors, pull stations, and notification devices. Design, install, and annual testing per NFPA 72.</p>
+            <a href="#contact" class="text-amber-500 text-sm font-semibold flex items-center gap-1 hover:gap-2 transition-all">Learn More <iconify-icon icon="mdi:arrow-right" width="16"></iconify-icon></a>
+          </div>
+          <div class="reveal card-glow group p-6 lg:p-8 rounded-2xl border border-zinc-800/80 bg-zinc-900/50 hover:border-amber-500/30 transition-all duration-300" style="transition-delay:0.2s">
+            <div class="w-14 h-14 rounded-xl bg-amber-500/10 flex items-center justify-center mb-5 group-hover:bg-amber-500/20 transition-colors">
+              <iconify-icon icon="mdi:fire-extinguisher" class="text-amber-500" width="28"></iconify-icon>
+            </div>
+            <h3 class="font-display text-xl font-bold text-white mb-3">Portable Fire Extinguishers</h3>
+            <p class="text-zinc-400 text-sm leading-relaxed mb-4">Supply, mounting, tagging, and annual maintenance of ABC, K-class, and CO2 extinguishers. OSHA and FDNY compliant placement plans.</p>
+            <a href="#contact" class="text-amber-500 text-sm font-semibold flex items-center gap-1 hover:gap-2 transition-all">Learn More <iconify-icon icon="mdi:arrow-right" width="16"></iconify-icon></a>
+          </div>
+          <div class="reveal card-glow group p-6 lg:p-8 rounded-2xl border border-zinc-800/80 bg-zinc-900/50 hover:border-amber-500/30 transition-all duration-300" style="transition-delay:0.25s">
+            <div class="w-14 h-14 rounded-xl bg-amber-500/10 flex items-center justify-center mb-5 group-hover:bg-amber-500/20 transition-colors">
+              <iconify-icon icon="mdi:fan" class="text-amber-500" width="28"></iconify-icon>
+            </div>
+            <h3 class="font-display text-xl font-bold text-white mb-3">Hood, Duct &amp; Exhaust Cleaning</h3>
+            <p class="text-zinc-400 text-sm leading-relaxed mb-4">NFPA 96 compliant kitchen exhaust cleaning for grease buildup prevention. Required for suppression system warranty and FDNY compliance.</p>
+            <a href="#contact" class="text-amber-500 text-sm font-semibold flex items-center gap-1 hover:gap-2 transition-all">Learn More <iconify-icon icon="mdi:arrow-right" width="16"></iconify-icon></a>
+          </div>
+        </div>
+        <!-- Wide Emergency Card -->
+        <div class="reveal mt-6 p-8 lg:p-10 rounded-2xl border border-amber-500/30 bg-gradient-to-r from-amber-500/10 via-zinc-900/80 to-zinc-900/80 relative overflow-hidden">
+          <div class="absolute top-0 right-0 w-64 h-64 bg-amber-500/5 rounded-full blur-3xl"></div>
+          <div class="relative flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
+            <div class="flex items-start gap-5">
+              <div class="w-16 h-16 rounded-xl bg-amber-500 flex items-center justify-center flex-shrink-0 animate-floatY">
+                <iconify-icon icon="mdi:alert-decagram" class="text-zinc-950" width="32"></iconify-icon>
+              </div>
+              <div>
+                <h3 class="font-display text-2xl lg:text-3xl font-bold text-white mb-2">Emergency Service &amp; FDNY Violation Correction</h3>
+                <p class="text-zinc-400 max-w-2xl">Received an FDNY violation or Order to Correct? We respond 24/7 to emergency calls, correct deficiencies, and prepare your property for re-inspection — fast.</p>
+              </div>
+            </div>
+            <div class="flex flex-col sm:flex-row gap-3 flex-shrink-0">
+              <a href="tel:+19298998965" class="inline-flex items-center justify-center gap-2 px-6 py-3 bg-amber-500 hover:bg-amber-400 text-zinc-950 font-bold rounded-lg transition-colors">
+                <iconify-icon icon="mdi:phone" width="20"></iconify-icon> Call Now
+              </a>
+              <a href="#contact" class="inline-flex items-center justify-center gap-2 px-6 py-3 border border-zinc-600 hover:border-amber-500/50 text-white font-semibold rounded-lg transition-colors">Report a Violation</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Us -->
+    <section id="why" class="py-20 lg:py-28 border-t border-zinc-800/50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center mb-20">
+          <div class="reveal-left relative">
+            <div class="relative rounded-2xl overflow-hidden aspect-[4/3]">
+              <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80" alt="Fire protection technician inspecting sprinkler system" class="w-full h-full object-cover">
+              <div class="absolute inset-0 bg-gradient-to-t from-zinc-950/60 to-transparent"></div>
+            </div>
+            <div class="absolute -bottom-6 -right-6 w-32 h-32 border-2 border-amber-500/30 rounded-2xl animate-spinSlow hidden lg:block" aria-hidden="true"></div>
+            <div class="absolute -top-4 -left-4 px-4 py-2 bg-amber-500 text-zinc-950 font-bold rounded-lg text-sm animate-floatY">FDNY Compliant</div>
+          </div>
+          <div>
+            <span class="reveal-right inline-block text-amber-500 text-sm font-semibold uppercase tracking-widest mb-4">Why Extinguishing Solutions</span>
+            <h2 class="reveal-right font-display text-3xl sm:text-4xl font-bold text-white mb-6" style="transition-delay:0.1s">Trusted Fire Protection Partner for NYC</h2>
+            <p class="reveal-right text-zinc-400 leading-relaxed mb-8" style="transition-delay:0.2s">We combine deep local code knowledge with responsive service. Whether you manage a restaurant, high-rise, or commercial property, our team delivers code-compliant solutions on time and on budget.</p>
+            <ul class="space-y-4">
+              <li class="reveal-right flex items-start gap-3" style="transition-delay:0.25s">
+                <iconify-icon icon="mdi:check-circle" class="text-amber-500 mt-0.5 flex-shrink-0" width="22"></iconify-icon>
+                <span class="text-zinc-300">Fully licensed and insured fire protection contractors</span>
+              </li>
+              <li class="reveal-right flex items-start gap-3" style="transition-delay:0.3s">
+                <iconify-icon icon="mdi:check-circle" class="text-amber-500 mt-0.5 flex-shrink-0" width="22"></iconify-icon>
+                <span class="text-zinc-300">NFPA, NYC Fire Code, and FDNY regulation expertise</span>
+              </li>
+              <li class="reveal-right flex items-start gap-3" style="transition-delay:0.35s">
+                <iconify-icon icon="mdi:check-circle" class="text-amber-500 mt-0.5 flex-shrink-0" width="22"></iconify-icon>
+                <span class="text-zinc-300">Transparent pricing with detailed written proposals</span>
+              </li>
+              <li class="reveal-right flex items-start gap-3" style="transition-delay:0.4s">
+                <iconify-icon icon="mdi:check-circle" class="text-amber-500 mt-0.5 flex-shrink-0" width="22"></iconify-icon>
+                <span class="text-zinc-300">Dedicated account managers for property portfolios</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <!-- Audience Cards -->
+        <div class="grid sm:grid-cols-3 gap-6">
+          <div class="reveal p-6 lg:p-8 rounded-2xl border border-zinc-800/80 bg-zinc-900/30 text-center">
+            <div class="w-16 h-16 mx-auto rounded-full bg-amber-500/10 flex items-center justify-center mb-5">
+              <iconify-icon icon="mdi:silverware-fork-knife" class="text-amber-500" width="28"></iconify-icon>
+            </div>
+            <h3 class="font-display text-lg font-bold text-white mb-2">Restaurants &amp; Food Service</h3>
+            <p class="text-zinc-400 text-sm">Kitchen suppression, hood cleaning, and extinguisher programs to keep your doors open and compliant.</p>
+          </div>
+          <div class="reveal p-6 lg:p-8 rounded-2xl border border-zinc-800/80 bg-zinc-900/30 text-center" style="transition-delay:0.1s">
+            <div class="w-16 h-16 mx-auto rounded-full bg-amber-500/10 flex items-center justify-center mb-5">
+              <iconify-icon icon="mdi:office-building" class="text-amber-500" width="28"></iconify-icon>
+            </div>
+            <h3 class="font-display text-lg font-bold text-white mb-2">Property Managers</h3>
+            <p class="text-zinc-400 text-sm">Centralized scheduling, violation tracking, and multi-building maintenance contracts.</p>
+          </div>
+          <div class="reveal p-6 lg:p-8 rounded-2xl border border-zinc-800/80 bg-zinc-900/30 text-center" style="transition-delay:0.2s">
+            <div class="w-16 h-16 mx-auto rounded-full bg-amber-500/10 flex items-center justify-center mb-5">
+              <iconify-icon icon="mdi:hard-hat" class="text-amber-500" width="28"></iconify-icon>
+            </div>
+            <h3 class="font-display text-lg font-bold text-white mb-2">General Contractors</h3>
+            <p class="text-zinc-400 text-sm">New construction fire protection design, rough-in, and final connection for certificate of occupancy.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section id="process" class="py-20 lg:py-28 border-t border-zinc-800/50 bg-zinc-900/20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+          <span class="reveal inline-block text-amber-500 text-sm font-semibold uppercase tracking-widest mb-4">How It Works</span>
+          <h2 class="reveal font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-4" style="transition-delay:0.1s">Our 4-Step Process</h2>
+          <p class="reveal text-zinc-400 max-w-2xl mx-auto" style="transition-delay:0.2s">From initial consultation to ongoing maintenance — a streamlined approach that minimizes downtime.</p>
+        </div>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div class="reveal relative text-center">
+            <div class="w-16 h-16 mx-auto rounded-full bg-amber-500 flex items-center justify-center font-display font-bold text-zinc-950 text-xl mb-5 relative z-10">01</div>
+            <div class="hidden lg:block absolute top-8 left-[60%] w-[80%] h-px bg-gradient-to-r from-amber-500/50 to-transparent"></div>
+            <h3 class="font-display text-lg font-bold text-white mb-2">Site Assessment</h3>
+            <p class="text-zinc-400 text-sm">We evaluate your property, review existing systems, and identify code requirements or violations.</p>
+          </div>
+          <div class="reveal relative text-center" style="transition-delay:0.1s">
+            <div class="w-16 h-16 mx-auto rounded-full bg-amber-500 flex items-center justify-center font-display font-bold text-zinc-950 text-xl mb-5 relative z-10">02</div>
+            <div class="hidden lg:block absolute top-8 left-[60%] w-[80%] h-px bg-gradient-to-r from-amber-500/50 to-transparent"></div>
+            <h3 class="font-display text-lg font-bold text-white mb-2">Custom Proposal</h3>
+            <p class="text-zinc-400 text-sm">Detailed scope of work, timeline, and transparent pricing — no hidden fees or surprises.</p>
+          </div>
+          <div class="reveal relative text-center" style="transition-delay:0.2s">
+            <div class="w-16 h-16 mx-auto rounded-full bg-amber-500 flex items-center justify-center font-display font-bold text-zinc-950 text-xl mb-5 relative z-10">03</div>
+            <div class="hidden lg:block absolute top-8 left-[60%] w-[80%] h-px bg-gradient-to-r from-amber-500/50 to-transparent"></div>
+            <h3 class="font-display text-lg font-bold text-white mb-2">Installation &amp; Repair</h3>
+            <p class="text-zinc-400 text-sm">Licensed technicians perform all work to NFPA and FDNY standards with minimal business disruption.</p>
+          </div>
+          <div class="reveal relative text-center" style="transition-delay:0.3s">
+            <div class="w-16 h-16 mx-auto rounded-full bg-amber-500 flex items-center justify-center font-display font-bold text-zinc-950 text-xl mb-5 relative z-10">04</div>
+            <h3 class="font-display text-lg font-bold text-white mb-2">Ongoing Maintenance</h3>
+            <p class="text-zinc-400 text-sm">Scheduled inspections, testing, and documentation to keep you compliant year-round.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Gallery -->
+    <section id="projects" class="py-20 lg:py-28 border-t border-zinc-800/50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 mb-12">
+          <div>
+            <span class="reveal inline-block text-amber-500 text-sm font-semibold uppercase tracking-widest mb-4">Recent Projects</span>
+            <h2 class="reveal font-display text-3xl sm:text-4xl font-bold text-white" style="transition-delay:0.1s">Work We're Proud Of</h2>
+          </div>
+          <div class="reveal flex flex-wrap gap-2" style="transition-delay:0.2s" role="group" aria-label="Filter projects by category">
+            <button class="gallery-filter active px-4 py-2 rounded-lg text-sm font-medium bg-amber-500 text-zinc-950 transition-colors" data-filter="all">All</button>
+            <button class="gallery-filter px-4 py-2 rounded-lg text-sm font-medium bg-zinc-800 text-zinc-400 hover:text-white transition-colors" data-filter="suppression">Suppression</button>
+            <button class="gallery-filter px-4 py-2 rounded-lg text-sm font-medium bg-zinc-800 text-zinc-400 hover:text-white transition-colors" data-filter="sprinkler">Sprinkler</button>
+            <button class="gallery-filter px-4 py-2 rounded-lg text-sm font-medium bg-zinc-800 text-zinc-400 hover:text-white transition-colors" data-filter="alarm">Alarm</button>
+            <button class="gallery-filter px-4 py-2 rounded-lg text-sm font-medium bg-zinc-800 text-zinc-400 hover:text-white transition-colors" data-filter="violation">Violations</button>
+          </div>
+        </div>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6" id="gallery-grid">
+          <div class="gallery-item reveal group relative rounded-2xl overflow-hidden aspect-[4/3]" data-category="suppression">
+            <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=600&q=80" alt="Commercial kitchen hood fire suppression installation" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute inset-0 bg-gradient-to-t from-zinc-950 via-zinc-950/40 to-transparent"></div>
+            <div class="absolute bottom-0 left-0 right-0 p-5">
+              <span class="text-amber-500 text-xs font-semibold uppercase tracking-wider">Suppression</span>
+              <h3 class="text-white font-display font-bold text-lg mt-1">Midtown Restaurant Kitchen</h3>
+              <p class="text-zinc-400 text-sm mt-1">Full Ansul system install + NFPA 96 hood cleaning</p>
+            </div>
+          </div>
+          <div class="gallery-item reveal group relative rounded-2xl overflow-hidden aspect-[4/3]" data-category="sprinkler" style="transition-delay:0.05s">
+            <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=600&q=80" alt="Fire sprinkler head installation in commercial building" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute inset-0 bg-gradient-to-t from-zinc-950 via-zinc-950/40 to-transparent"></div>
+            <div class="absolute bottom-0 left-0 right-0 p-5">
+              <span class="text-amber-500 text-xs font-semibold uppercase tracking-wider">Sprinkler</span>
+              <h3 class="text-white font-display font-bold text-lg mt-1">Brooklyn Mixed-Use Building</h3>
+              <p class="text-zinc-400 text-sm mt-1">Wet pipe sprinkler retrofit — 12 floors</p>
+            </div>
+          </div>
+          <div class="gallery-item reveal group relative rounded-2xl overflow-hidden aspect-[4/3]" data-category="alarm" style="transition-delay:0.1s">
+            <img src="https://images.unsplash.com/photo-1513828583688-c52646db42da?w=600&q=80" alt="Fire alarm control panel in commercial building" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute inset-0 bg-gradient-to-t from-zinc-950 via-zinc-950/40 to-transparent"></div>
+            <div class="absolute bottom-0 left-0 right-0 p-5">
+              <span class="text-amber-500 text-xs font-semibold uppercase tracking-wider">Alarm</span>
+              <h3 class="text-white font-display font-bold text-lg mt-1">Queens Office Complex</h3>
+              <p class="text-zinc-400 text-sm mt-1">Addressable fire alarm upgrade — NFPA 72</p>
+            </div>
+          </div>
+          <div class="gallery-item reveal group relative rounded-2xl overflow-hidden aspect-[4/3]" data-category="violation" style="transition-delay:0.15s">
+            <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=600&q=80" alt="Fire safety inspection and violation correction" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute inset-0 bg-gradient-to-t from-zinc-950 via-zinc-950/40 to-transparent"></div>
+            <div class="absolute bottom-0 left-0 right-0 p-5">
+              <span class="text-amber-500 text-xs font-semibold uppercase tracking-wider">Violations</span>
+              <h3 class="text-white font-display font-bold text-lg mt-1">Bronx Retail Storefront</h3>
+              <p class="text-zinc-400 text-sm mt-1">FDNY violation cleared in 48 hours</p>
+            </div>
+          </div>
+          <div class="gallery-item reveal group relative rounded-2xl overflow-hidden aspect-[4/3]" data-category="suppression" style="transition-delay:0.2s">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&q=80" alt="Restaurant kitchen with commercial cooking equipment" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute inset-0 bg-gradient-to-t from-zinc-950 via-zinc-950/40 to-transparent"></div>
+            <div class="absolute bottom-0 left-0 right-0 p-5">
+              <span class="text-amber-500 text-xs font-semibold uppercase tracking-wider">Suppression</span>
+              <h3 class="text-white font-display font-bold text-lg mt-1">Staten Island Banquet Hall</h3>
+              <p class="text-zinc-400 text-sm mt-1">Dual hood suppression + duct cleaning program</p>
+            </div>
+          </div>
+          <div class="gallery-item reveal group relative rounded-2xl overflow-hidden aspect-[4/3]" data-category="sprinkler" style="transition-delay:0.25s">
+            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&q=80" alt="High-rise building fire protection systems" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+            <div class="absolute inset-0 bg-gradient-to-t from-zinc-950 via-zinc-950/40 to-transparent"></div>
+            <div class="absolute bottom-0 left-0 right-0 p-5">
+              <span class="text-amber-500 text-xs font-semibold uppercase tracking-wider">Sprinkler</span>
+              <h3 class="text-white font-display font-bold text-lg mt-1">Manhattan High-Rise</h3>
+              <p class="text-zinc-400 text-sm mt-1">Standpipe testing + sprinkler 5-year inspection</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Service Area -->
+    <section class="py-20 lg:py-28 border-t border-zinc-800/50 bg-zinc-900/20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12">
+          <span class="reveal inline-block text-amber-500 text-sm font-semibold uppercase tracking-widest mb-4">Service Area</span>
+          <h2 class="reveal font-display text-3xl sm:text-4xl font-bold text-white mb-4" style="transition-delay:0.1s">Serving the Greater NYC Metro</h2>
+          <p class="reveal text-zinc-400 max-w-2xl mx-auto" style="transition-delay:0.2s">Based in New York, NY — we provide fire protection services across all five boroughs, Long Island, and Westchester County.</p>
+        </div>
+        <div class="reveal flex flex-wrap justify-center gap-3 max-w-4xl mx-auto">
+          <span class="px-4 py-2 rounded-full border border-zinc-700 bg-zinc-900/50 text-zinc-300 text-sm hover:border-amber-500/50 transition-colors">Manhattan</span>
+          <span class="px-4 py-2 rounded-full border border-zinc-700 bg-zinc-900/50 text-zinc-300 text-sm hover:border-amber-500/50 transition-colors">Brooklyn</span>
+          <span class="px-4 py-2 rounded-full border border-zinc-700 bg-zinc-900/50 text-zinc-300 text-sm hover:border-amber-500/50 transition-colors">Queens</span>
+          <span class="px-4 py-2 rounded-full border border-zinc-700 bg-zinc-900/50 text-zinc-300 text-sm hover:border-amber-500/50 transition-colors">The Bronx</span>
+          <span class="px-4 py-2 rounded-full border border-zinc-700 bg-zinc-900/50 text-zinc-300 text-sm hover:border-amber-500/50 transition-colors">Staten Island</span>
+          <span class="px-4 py-2 rounded-full border border-zinc-700 bg-zinc-900/50 text-zinc-300 text-sm hover:border-amber-500/50 transition-colors">Long Island</span>
+          <span class="px-4 py-2 rounded-full border border-zinc-700 bg-zinc-900/50 text-zinc-300 text-sm hover:border-amber-500/50 transition-colors">Nassau County</span>
+          <span class="px-4 py-2 rounded-full border border-zinc-700 bg-zinc-900/50 text-zinc-300 text-sm hover:border-amber-500/50 transition-colors">Suffolk County</span>
+          <span class="px-4 py-2 rounded-full border border-zinc-700 bg-zinc-900/50 text-zinc-300 text-sm hover:border-amber-500/50 transition-colors">Westchester</span>
+          <span class="px-4 py-2 rounded-full border border-zinc-700 bg-zinc-900/50 text-zinc-300 text-sm hover:border-amber-500/50 transition-colors">Yonkers</span>
+          <span class="px-4 py-2 rounded-full border border-zinc-700 bg-zinc-900/50 text-zinc-300 text-sm hover:border-amber-500/50 transition-colors">White Plains</span>
+          <span class="px-4 py-2 rounded-full border border-zinc-700 bg-zinc-900/50 text-zinc-300 text-sm hover:border-amber-500/50 transition-colors">New Rochelle</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="py-20 lg:py-28 border-t border-zinc-800/50">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12">
+          <span class="reveal inline-block text-amber-500 text-sm font-semibold uppercase tracking-widest mb-4">FAQ</span>
+          <h2 class="reveal font-display text-3xl sm:text-4xl font-bold text-white mb-4" style="transition-delay:0.1s">Frequently Asked Questions</h2>
+        </div>
+        <div class="space-y-3" id="faq-accordion">
+          <div class="faq-item reveal border border-zinc-800/80 rounded-xl bg-zinc-900/30 overflow-hidden">
+            <button class="faq-trigger w-full flex items-center justify-between p-5 text-left" aria-expanded="false">
+              <span class="font-display font-semibold text-white pr-4">How often do fire extinguishers need to be inspected in NYC?</span>
+              <iconify-icon icon="mdi:plus" class="faq-icon text-amber-500 flex-shrink-0 transition-transform" width="24"></iconify-icon>
+            </button>
+            <div class="faq-answer px-5 pb-0">
+              <p class="text-zinc-400 text-sm leading-relaxed pb-5">Portable fire extinguishers must be inspected monthly by the building owner or designated person, and receive a professional annual maintenance tag. We provide both monthly inspection training and annual servicing to keep you FDNY compliant.</p>
+            </div>
+          </div>
+          <div class="faq-item reveal border border-zinc-800/80 rounded-xl bg-zinc-900/30 overflow-hidden" style="transition-delay:0.05s">
+            <button class="faq-trigger w-full flex items-center justify-between p-5 text-left" aria-expanded="false">
+              <span class="font-display font-semibold text-white pr-4">What should I do if I receive an FDNY violation?</span>
+              <iconify-icon icon="mdi:plus" class="faq-icon text-amber-500 flex-shrink-0 transition-transform" width="24"></iconify-icon>
+            </button>
+            <div class="faq-answer px-5 pb-0">
+              <p class="text-zinc-400 text-sm leading-relaxed pb-5">Contact us immediately at <a href="tel:+19298998965" class="text-amber-500 hover:underline">(929) 899-8965</a>. We will review the violation notice, assess the deficiency on-site, perform corrections, and help you schedule re-inspection before penalties escalate.</p>
+            </div>
+          </div>
+          <div class="faq-item reveal border border-zinc-800/80 rounded-xl bg-zinc-900/30 overflow-hidden" style="transition-delay:0.1s">
+            <button class="faq-trigger w-full flex items-center justify-between p-5 text-left" aria-expanded="false">
+              <span class="font-display font-semibold text-white pr-4">Do restaurants need both hood cleaning and fire suppression?</span>
+              <iconify-icon icon="mdi:plus" class="faq-icon text-amber-500 flex-shrink-0 transition-transform" width="24"></iconify-icon>
+            </button>
+            <div class="faq-answer px-5 pb-0">
+              <p class="text-zinc-400 text-sm leading-relaxed pb-5">Yes. NFPA 96 requires regular kitchen exhaust cleaning, and NFPA 17A covers suppression systems. Grease buildup can disable suppression nozzles and void warranties. We offer bundled programs for both services.</p>
+            </div>
+          </div>
+          <div class="faq-item reveal border border-zinc-800/80 rounded-xl bg-zinc-900/30 overflow-hidden" style="transition-delay:0.15s">
+            <button class="faq-trigger w-full flex items-center justify-between p-5 text-left" aria-expanded="false">
+              <span class="font-display font-semibold text-white pr-4">How often do sprinkler systems need testing?</span>
+              <iconify-icon icon="mdi:plus" class="faq-icon text-amber-500 flex-shrink-0 transition-transform" width="24"></iconify-icon>
+            </button>
+            <div class="faq-answer px-5 pb-0">
+              <p class="text-zinc-400 text-sm leading-relaxed pb-5">Quarterly and annual inspections are required per NFPA 25. Gauges, valves, and alarm devices are checked regularly. A full 5-year internal inspection and hydrostatic testing of certain components is also mandated.</p>
+            </div>
+          </div>
+          <div class="faq-item reveal border border-zinc-800/80 rounded-xl bg-zinc-900/30 overflow-hidden" style="transition-delay:0.2s">
+            <button class="faq-trigger w-full flex items-center justify-between p-5 text-left" aria-expanded="false">
+              <span class="font-display font-semibold text-white pr-4">Are you available for emergency calls outside business hours?</span>
+              <iconify-icon icon="mdi:plus" class="faq-icon text-amber-500 flex-shrink-0 transition-transform" width="24"></iconify-icon>
+            </button>
+            <div class="faq-answer px-5 pb-0">
+              <p class="text-zinc-400 text-sm leading-relaxed pb-5">Absolutely. We offer 24/7 emergency response for system failures, FDNY violations with tight deadlines, and post-incident recharges. Call <a href="tel:+19298998965" class="text-amber-500 hover:underline">(929) 899-8965</a> any time.</p>
+            </div>
+          </div>
+          <div class="faq-item reveal border border-zinc-800/80 rounded-xl bg-zinc-900/30 overflow-hidden" style="transition-delay:0.25s">
+            <button class="faq-trigger w-full flex items-center justify-between p-5 text-left" aria-expanded="false">
+              <span class="font-display font-semibold text-white pr-4">Do you provide free estimates?</span>
+              <iconify-icon icon="mdi:plus" class="faq-icon text-amber-500 flex-shrink-0 transition-transform" width="24"></iconify-icon>
+            </button>
+            <div class="faq-answer px-5 pb-0">
+              <p class="text-zinc-400 text-sm leading-relaxed pb-5">Yes. We provide free on-site assessments and written proposals for new installations, system upgrades, and violation corrections. Maintenance contract pricing is also available upon request.</p>
+            </div>
+          </div>
+          <div class="faq-item reveal border border-zinc-800/80 rounded-xl bg-zinc-900/30 overflow-hidden" style="transition-delay:0.3s">
+            <button class="faq-trigger w-full flex items-center justify-between p-5 text-left" aria-expanded="false">
+              <span class="font-display font-semibold text-white pr-4">What areas do you serve?</span>
+              <iconify-icon icon="mdi:plus" class="faq-icon text-amber-500 flex-shrink-0 transition-transform" width="24"></iconify-icon>
+            </button>
+            <div class="faq-answer px-5 pb-0">
+              <p class="text-zinc-400 text-sm leading-relaxed pb-5">We serve all five NYC boroughs — Manhattan, Brooklyn, Queens, the Bronx, and Staten Island — plus Long Island (Nassau and Suffolk counties) and Westchester County including Yonkers, White Plains, and New Rochelle.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Band -->
+    <section class="py-16 lg:py-20 border-t border-zinc-800/50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="reveal relative rounded-2xl overflow-hidden bg-gradient-to-r from-amber-500/20 via-amber-600/10 to-zinc-900 border border-amber-500/20 p-8 lg:p-12 text-center">
+          <div class="absolute inset-0 opacity-30" style="background: linear-gradient(90deg, transparent, rgba(245,158,11,0.1), transparent); background-size: 200% auto; animation: shimmer 3s linear infinite;" aria-hidden="true"></div>
+          <div class="relative">
+            <h2 class="font-display text-2xl sm:text-3xl lg:text-4xl font-bold text-white mb-4">Ready to Protect Your Property?</h2>
+            <p class="text-zinc-400 max-w-xl mx-auto mb-8">Get a free quote or schedule an emergency visit. Our team responds fast — because fire safety can't wait.</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+              <a href="#contact" class="magnetic-btn inline-flex items-center justify-center gap-2 px-8 py-4 bg-amber-500 hover:bg-amber-400 text-zinc-950 font-bold rounded-lg transition-colors">
+                Get a Free Quote
+                <iconify-icon icon="mdi:arrow-right" width="20"></iconify-icon>
+              </a>
+              <a href="tel:+19298998965" class="inline-flex items-center justify-center gap-2 px-8 py-4 border border-zinc-600 hover:border-amber-500/50 text-white font-semibold rounded-lg transition-colors">
+                <iconify-icon icon="mdi:phone" width="20"></iconify-icon>
+                (929) 899-8965
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-20 lg:py-28 border-t border-zinc-800/50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-2 gap-12 lg:gap-16">
+          <div>
+            <span class="reveal-left inline-block text-amber-500 text-sm font-semibold uppercase tracking-widest mb-4">Contact Us</span>
+            <h2 class="reveal-left font-display text-3xl sm:text-4xl font-bold text-white mb-6" style="transition-delay:0.1s">Let's Talk Fire Safety</h2>
+            <p class="reveal-left text-zinc-400 leading-relaxed mb-8" style="transition-delay:0.2s">Fill out the form and we'll respond within one business day. For emergencies or FDNY violations, call us directly.</p>
+            <div class="reveal-left space-y-5" style="transition-delay:0.3s">
+              <a href="tel:+19298998965" class="flex items-center gap-4 group">
+                <div class="w-12 h-12 rounded-lg bg-amber-500/10 flex items-center justify-center group-hover:bg-amber-500/20 transition-colors">
+                  <iconify-icon icon="mdi:phone" class="text-amber-500" width="22"></iconify-icon>
+                </div>
+                <div>
+                  <div class="text-xs text-zinc-500 uppercase tracking-wider">Phone</div>
+                  <div class="text-white font-semibold">(929) 899-8965</div>
+                </div>
+              </a>
+              <a href="mailto:info@extinguishingsolutions.com" class="flex items-center gap-4 group">
+                <div class="w-12 h-12 rounded-lg bg-amber-500/10 flex items-center justify-center group-hover:bg-amber-500/20 transition-colors">
+                  <iconify-icon icon="mdi:email" class="text-amber-500" width="22"></iconify-icon>
+                </div>
+                <div>
+                  <div class="text-xs text-zinc-500 uppercase tracking-wider">Email</div>
+                  <div class="text-white font-semibold">info@extinguishingsolutions.com</div>
+                </div>
+              </a>
+              <div class="flex items-center gap-4">
+                <div class="w-12 h-12 rounded-lg bg-amber-500/10 flex items-center justify-center">
+                  <iconify-icon icon="mdi:map-marker" class="text-amber-500" width="22"></iconify-icon>
+                </div>
+                <div>
+                  <div class="text-xs text-zinc-500 uppercase tracking-wider">Location</div>
+                  <div class="text-white font-semibold">New York, NY</div>
+                  <div class="text-zinc-500 text-sm">NYC • Long Island • Westchester</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="reveal-right">
+            <form id="contact-form" class="p-6 lg:p-8 rounded-2xl border border-zinc-800/80 bg-zinc-900/50 space-y-5" novalidate>
+              <div class="grid sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="name" class="block text-sm font-medium text-zinc-300 mb-2">Name / Company</label>
+                  <input type="text" id="name" name="name" required class="w-full px-4 py-3 rounded-lg bg-zinc-950 border border-zinc-700 text-white placeholder-zinc-600 focus:border-amber-500 focus:outline-none focus:ring-1 focus:ring-amber-500 transition-colors" placeholder="John Smith / ABC Restaurant">
+                </div>
+                <div>
+                  <label for="email" class="block text-sm font-medium text-zinc-300 mb-2">Email</label>
+                  <input type="email" id="email" name="email" required class="w-full px-4 py-3 rounded-lg bg-zinc-950 border border-zinc-700 text-white placeholder-zinc-600 focus:border-amber-500 focus:outline-none focus:ring-1 focus:ring-amber-500 transition-colors" placeholder="you@company.com">
+                </div>
+              </div>
+              <div class="grid sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="phone" class="block text-sm font-medium text-zinc-300 mb-2">Phone</label>
+                  <input type="tel" id="phone" name="phone" class="w-full px-4 py-3 rounded-lg bg-zinc-950 border border-zinc-700 text-white placeholder-zinc-600 focus:border-amber-500 focus:outline-none focus:ring-1 focus:ring-amber-500 transition-colors" placeholder="(929) 555-0100">
+                </div>
+                <div>
+                  <label for="address" class="block text-sm font-medium text-zinc-300 mb-2">Property Address</label>
+                  <input type="text" id="address" name="address" class="w-full px-4 py-3 rounded-lg bg-zinc-950 border border-zinc-700 text-white placeholder-zinc-600 focus:border-amber-500 focus:outline-none focus:ring-1 focus:ring-amber-500 transition-colors" placeholder="123 Main St, Brooklyn, NY">
+                </div>
+              </div>
+              <div>
+                <label for="service" class="block text-sm font-medium text-zinc-300 mb-2">Service Needed</label>
+                <select id="service" name="service" class="w-full px-4 py-3 rounded-lg bg-zinc-950 border border-zinc-700 text-white focus:border-amber-500 focus:outline-none focus:ring-1 focus:ring-amber-500 transition-colors">
+                  <option value="">Select a service...</option>
+                  <option value="suppression">Commercial Kitchen Fire Suppression</option>
+                  <option value="sprinkler">Fire Sprinkler Systems</option>
+                  <option value="standpipe">Standpipe &amp; Hose</option>
+                  <option value="alarm">Fire Alarm &amp; Detection</option>
+                  <option value="extinguisher">Portable Fire Extinguishers</option>
+                  <option value="cleaning">Hood / Duct / Exhaust Cleaning</option>
+                  <option value="emergency">Emergency Service / FDNY Violation</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+              <div>
+                <label for="message" class="block text-sm font-medium text-zinc-300 mb-2">Message</label>
+                <textarea id="message" name="message" rows="4" class="w-full px-4 py-3 rounded-lg bg-zinc-950 border border-zinc-700 text-white placeholder-zinc-600 focus:border-amber-500 focus:outline-none focus:ring-1 focus:ring-amber-500 transition-colors resize-none" placeholder="Tell us about your project or violation..."></textarea>
+              </div>
+              <button type="submit" class="magnetic-btn w-full inline-flex items-center justify-center gap-2 px-8 py-4 bg-amber-500 hover:bg-amber-400 text-zinc-950 font-bold rounded-lg transition-colors">
+                Send Message
+                <iconify-icon icon="mdi:send" width="20"></iconify-icon>
+              </button>
+              <div id="form-success" class="hidden text-center p-4 rounded-lg bg-green-500/10 border border-green-500/30 text-green-400 text-sm" role="alert">
+                <iconify-icon icon="mdi:check-circle" width="20" class="inline mr-2"></iconify-icon>
+                Thank you! We'll be in touch within one business day.
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="relative z-10 border-t border-zinc-800/50 bg-zinc-950">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-8">
+        <div class="sm:col-span-2 lg:col-span-1">
+          <a href="#start" class="flex items-center gap-3 mb-5" aria-label="Extinguishing Solutions home">
+            <div class="w-10 h-10 rounded-lg bg-amber-500 flex items-center justify-center font-display font-bold text-zinc-950 text-lg">ES</div>
+            <span class="font-display font-bold text-white text-lg">Extinguishing Solutions</span>
+          </a>
+          <p class="text-zinc-500 text-sm leading-relaxed mb-5">Full-service fire protection for commercial and residential properties across New York City, Long Island, and Westchester County.</p>
+          <a href="tel:+19298998965" class="text-amber-500 font-semibold text-sm hover:underline">(929) 899-8965</a>
+        </div>
+        <div>
+          <h4 class="font-display font-bold text-white mb-4">Quick Links</h4>
+          <ul class="space-y-2">
+            <li><a href="#services" class="text-zinc-500 text-sm hover:text-amber-500 transition-colors">Services</a></li>
+            <li><a href="#why" class="text-zinc-500 text-sm hover:text-amber-500 transition-colors">Why Us</a></li>
+            <li><a href="#process" class="text-zinc-500 text-sm hover:text-amber-500 transition-colors">Process</a></li>
+            <li><a href="#projects" class="text-zinc-500 text-sm hover:text-amber-500 transition-colors">Projects</a></li>
+            <li><a href="#faq" class="text-zinc-500 text-sm hover:text-amber-500 transition-colors">FAQ</a></li>
+            <li><a href="#contact" class="text-zinc-500 text-sm hover:text-amber-500 transition-colors">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-display font-bold text-white mb-4">Services</h4>
+          <ul class="space-y-2">
+            <li><a href="#services" class="text-zinc-500 text-sm hover:text-amber-500 transition-colors">Kitchen Fire Suppression</a></li>
+            <li><a href="#services" class="text-zinc-500 text-sm hover:text-amber-500 transition-colors">Fire Sprinkler Systems</a></li>
+            <li><a href="#services" class="text-zinc-500 text-sm hover:text-amber-500 transition-colors">Standpipe &amp; Hose</a></li>
+            <li><a href="#services" class="text-zinc-500 text-sm hover:text-amber-500 transition-colors">Fire Alarm &amp; Detection</a></li>
+            <li><a href="#services" class="text-zinc-500 text-sm hover:text-amber-500 transition-colors">Fire Extinguishers</a></li>
+            <li><a href="#services" class="text-zinc-500 text-sm hover:text-amber-500 transition-colors">Hood &amp; Duct Cleaning</a></li>
+            <li><a href="#services" class="text-zinc-500 text-sm hover:text-amber-500 transition-colors">Emergency &amp; Violations</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-display font-bold text-white mb-4">Contact</h4>
+          <ul class="space-y-3 text-sm">
+            <li class="flex items-start gap-2 text-zinc-500">
+              <iconify-icon icon="mdi:phone" class="text-amber-500 mt-0.5 flex-shrink-0" width="16"></iconify-icon>
+              <a href="tel:+19298998965" class="hover:text-amber-500 transition-colors">(929) 899-8965</a>
+            </li>
+            <li class="flex items-start gap-2 text-zinc-500">
+              <iconify-icon icon="mdi:email" class="text-amber-500 mt-0.5 flex-shrink-0" width="16"></iconify-icon>
+              <a href="mailto:info@extinguishingsolutions.com" class="hover:text-amber-500 transition-colors">info@extinguishingsolutions.com</a>
+            </li>
+            <li class="flex items-start gap-2 text-zinc-500">
+              <iconify-icon icon="mdi:map-marker" class="text-amber-500 mt-0.5 flex-shrink-0" width="16"></iconify-icon>
+              <span>New York, NY<br>NYC • Long Island • Westchester</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="mt-12 pt-8 border-t border-zinc-800/50 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p class="text-zinc-600 text-sm">&copy; 2026 Extinguishing Solutions. All rights reserved.</p>
+        <p class="text-zinc-600 text-xs">Licensed &amp; insured fire protection contractor serving the greater New York metro area.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+  (function() {
+    'use strict';
+
+    // Scroll Progress Bar
+    var progressBar = document.getElementById('scroll-progress');
+    function updateScrollProgress() {
+      var scrollTop = window.scrollY;
+      var docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      var progress = docHeight > 0 ? scrollTop / docHeight : 0;
+      progressBar.style.transform = 'scaleX(' + progress + ')';
+    }
+    window.addEventListener('scroll', updateScrollProgress, { passive: true });
+    updateScrollProgress();
+
+    // Header border on scroll
+    var header = document.getElementById('site-header');
+    function updateHeader() {
+      if (window.scrollY > 50) {
+        header.classList.add('bg-zinc-950/80', 'backdrop-blur-xl', 'border-b', 'border-zinc-800/50');
+      } else {
+        header.classList.remove('bg-zinc-950/80', 'backdrop-blur-xl', 'border-b', 'border-zinc-800/50');
+      }
+    }
+    window.addEventListener('scroll', updateHeader, { passive: true });
+    updateHeader();
+
+    // Mobile menu toggle
+    var menuBtn = document.getElementById('mobile-menu-btn');
+    var mobileMenu = document.getElementById('mobile-menu');
+    var iconOpen = document.getElementById('menu-icon-open');
+    var iconClose = document.getElementById('menu-icon-close');
+    var menuOpen = false;
+
+    menuBtn.addEventListener('click', function() {
+      menuOpen = !menuOpen;
+      mobileMenu.classList.toggle('open', menuOpen);
+      iconOpen.classList.toggle('hidden', menuOpen);
+      iconClose.classList.toggle('hidden', !menuOpen);
+      menuBtn.setAttribute('aria-expanded', menuOpen);
+    });
+
+    document.querySelectorAll('.mobile-nav-link').forEach(function(link) {
+      link.addEventListener('click', function() {
+        menuOpen = false;
+        mobileMenu.classList.remove('open');
+        iconOpen.classList.remove('hidden');
+        iconClose.classList.add('hidden');
+        menuBtn.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // Particle animation
+    var canvas = document.getElementById('particle-canvas');
+    var ctx = canvas.getContext('2d');
+    var particles = [];
+    var particleCount = 60;
+
+    function resizeCanvas() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+    }
+    resizeCanvas();
+    window.addEventListener('resize', resizeCanvas);
+
+    for (var i = 0; i < particleCount; i++) {
+      particles.push({
+        x: Math.random() * canvas.width,
+        y: Math.random() * canvas.height,
+        radius: Math.random() * 2 + 0.5,
+        speedX: (Math.random() - 0.5) * 0.3,
+        speedY: (Math.random() - 0.5) * 0.3,
+        opacity: Math.random() * 0.5 + 0.1
+      });
+    }
+
+    function animateParticles() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      particles.forEach(function(p) {
+        p.x += p.speedX;
+        p.y += p.speedY;
+        if (p.x < 0) p.x = canvas.width;
+        if (p.x > canvas.width) p.x = 0;
+        if (p.y < 0) p.y = canvas.height;
+        if (p.y > canvas.height) p.y = 0;
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
+        ctx.fillStyle = 'rgba(245, 158, 11, ' + p.opacity + ')';
+        ctx.fill();
+      });
+      particles.forEach(function(p, i) {
+        particles.slice(i + 1).forEach(function(p2) {
+          var dx = p.x - p2.x;
+          var dy = p.y - p2.y;
+          var dist = Math.sqrt(dx * dx + dy * dy);
+          if (dist < 120) {
+            ctx.beginPath();
+            ctx.moveTo(p.x, p.y);
+            ctx.lineTo(p2.x, p2.y);
+            ctx.strokeStyle = 'rgba(245, 158, 11, ' + (0.08 * (1 - dist / 120)) + ')';
+            ctx.lineWidth = 0.5;
+            ctx.stroke();
+          }
+        });
+      });
+      requestAnimationFrame(animateParticles);
+    }
+    animateParticles();
+
+    // Reveal on scroll (IntersectionObserver)
+    var revealEls = document.querySelectorAll('.reveal, .reveal-left, .reveal-right');
+    var revealObserver = new IntersectionObserver(function(entries) {
+      entries.forEach(function(entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+    revealEls.forEach(function(el) { revealObserver.observe(el); });
+
+    // Counter animation
+    var counters = document.querySelectorAll('.stat-counter');
+    var countersAnimated = false;
+    var counterObserver = new IntersectionObserver(function(entries) {
+      entries.forEach(function(entry) {
+        if (entry.isIntersecting && !countersAnimated) {
+          countersAnimated = true;
+          counters.forEach(function(counter) {
+            var target = parseInt(counter.getAttribute('data-target'), 10);
+            var suffix = counter.getAttribute('data-suffix') || '';
+            var duration = 2000;
+            var start = 0;
+            var startTime = null;
+            function step(timestamp) {
+              if (!startTime) startTime = timestamp;
+              var progress = Math.min((timestamp - startTime) / duration, 1);
+              var eased = 1 - Math.pow(1 - progress, 3);
+              counter.textContent = Math.floor(eased * target) + suffix;
+              if (progress < 1) requestAnimationFrame(step);
+            }
+            requestAnimationFrame(step);
+          });
+        }
+      });
+    }, { threshold: 0.5 });
+    if (counters.length) counterObserver.observe(counters[0].closest('section'));
+
+    // Gallery filter
+    var filterBtns = document.querySelectorAll('.gallery-filter');
+    var galleryItems = document.querySelectorAll('.gallery-item');
+    filterBtns.forEach(function(btn) {
+      btn.addEventListener('click', function() {
+        var filter = btn.getAttribute('data-filter');
+        filterBtns.forEach(function(b) {
+          b.classList.remove('active', 'bg-amber-500', 'text-zinc-950');
+          b.classList.add('bg-zinc-800', 'text-zinc-400');
+        });
+        btn.classList.add('active', 'bg-amber-500', 'text-zinc-950');
+        btn.classList.remove('bg-zinc-800', 'text-zinc-400');
+        galleryItems.forEach(function(item) {
+          if (filter === 'all' || item.getAttribute('data-category') === filter) {
+            item.classList.remove('hidden-filter');
+          } else {
+            item.classList.add('hidden-filter');
+          }
+        });
+      });
+    });
+
+    // FAQ accordion
+    document.querySelectorAll('.faq-trigger').forEach(function(trigger) {
+      trigger.addEventListener('click', function() {
+        var item = trigger.closest('.faq-item');
+        var isOpen = item.classList.contains('open');
+        document.querySelectorAll('.faq-item').forEach(function(faq) {
+          faq.classList.remove('open');
+          faq.querySelector('.faq-trigger').setAttribute('aria-expanded', 'false');
+        });
+        if (!isOpen) {
+          item.classList.add('open');
+          trigger.setAttribute('aria-expanded', 'true');
+        }
+      });
+    });
+
+    // Form submit thank-you
+    var contactForm = document.getElementById('contact-form');
+    var formSuccess = document.getElementById('form-success');
+    contactForm.addEventListener('submit', function(e) {
+      e.preventDefault();
+      var name = document.getElementById('name').value.trim();
+      var email = document.getElementById('email').value.trim();
+      if (!name || !email) return;
+      contactForm.querySelector('button[type="submit"]').classList.add('hidden');
+      formSuccess.classList.remove('hidden');
+      contactForm.reset();
+      setTimeout(function() {
+        formSuccess.classList.add('hidden');
+        contactForm.querySelector('button[type="submit"]').classList.remove('hidden');
+      }, 5000);
+    });
+
+    // Hero parallax
+    var heroBg = document.getElementById('hero-bg');
+    function updateParallax() {
+      if (heroBg) {
+        var offset = window.scrollY * 0.3;
+        heroBg.style.transform = 'translateY(' + offset + 'px) scale(1.1)';
+      }
+    }
+    window.addEventListener('scroll', updateParallax, { passive: true });
+
+    // Magnetic button effect
+    document.querySelectorAll('.magnetic-btn').forEach(function(btn) {
+      btn.addEventListener('mousemove', function(e) {
+        var rect = btn.getBoundingClientRect();
+        var x = e.clientX - rect.left - rect.width / 2;
+        var y = e.clientY - rect.top - rect.height / 2;
+        btn.style.transform = 'translate(' + (x * 0.15) + 'px, ' + (y * 0.15) + 'px)';
+      });
+      btn.addEventListener('mouseleave', function() {
+        btn.style.transform = '';
+      });
+    });
+
+  })();
+  </script>
+</body>
+</html>
